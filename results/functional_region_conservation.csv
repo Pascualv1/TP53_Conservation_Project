@@ -1,0 +1,6 @@
+Region,Start,End,Total_Positions,Positions_Analyzed,Average_Conservation,Average_Coverage
+Transactivation Domain,1,61,61,46,62.21343873517786,88.11475409836065
+Proline-Rich Region,64,92,29,19,55.438596491228076,75.57471264367817
+DNA-Binding Domain,102,292,191,191,83.95922576550848,99.69458987783594
+Tetramerization Domain,325,356,32,32,74.47916666666666,100.0
+C-Terminal Regulatory Domain,363,393,31,26,68.71794871794872,89.247311827957
